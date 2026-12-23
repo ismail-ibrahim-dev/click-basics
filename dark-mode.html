@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Toggle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="dark.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <span class="badge">Exercise 2</span> 
+        <h1>Dark Mode Toggle</h1>
+        <p class="desc">One button changes the page colors between light and dark.</p>
+        <div class="box">
+            <h2 id="modeTitle">Light Mode</h2>
+            <p id="modeText">The page is light now.</p>
+            <button class="primary" onclick="toggleMode()">
+                <i id="btnIcon" class="fa-solid fa-moon"></i>
+                <span id="btnText">Dark Mode</span>
+            </button>
+        </div>
+    </div>
+    <script src="dark-mode.js"></script>
+</body>
+
+</html>

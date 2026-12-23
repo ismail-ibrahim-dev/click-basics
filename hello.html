@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Say Hello</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="hello.css">
+</head>
+<body>
+
+    <div class="card">
+        <span class="badge">Exercise 4</span>
+        <h1>Say Hello</h1>
+        <p class="desc">Write your name and click the button. A message show under it.</p>
+        <div class="box">
+            <label for="nameInput">Your name</label>
+            <input id="nameInput" class="name-input" type="text" placeholder="Type your name...">
+            <button class="primary full" onclick="sayHello()">Say Hello</button>
+            <p id="message" class="message">Your message shows here</p>
+        </div>
+    </div>
+
+    <script src="hello.js"></script>
+</body>
+</html>
